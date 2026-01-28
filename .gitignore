@@ -1,0 +1,10 @@
+# Simulation outputs
+sim/*.vcd
+sim/*.vvp
+
+# Icarus temporary files
+*.vvp
+*.vcd
+
+# Editor files
+.vscode/
